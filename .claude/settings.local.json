@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm view *)",
+      "Bash(npx next *)",
+      "Bash(node -e ' *)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
